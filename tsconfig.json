@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "lib": ["es2021", "dom"],
+    "module": "commonjs",
+    "target": "ES2021",
+    "esModuleInterop": true,
+    "typeRoots": ["./node_modules/@types"],
+    "resolveJsonModule": true,
+    "outDir": "./dist",
+    "rootDir": "./src"
+  },
+  "include": ["src/**/*.ts", "tests/**/*.ts"]
+}
+

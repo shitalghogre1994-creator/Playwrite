@@ -1,0 +1,15 @@
+export const adminConfig_selectors = {
+    brandsDropdown: '[aria-labelledby="franchiseBrandsLabel"]',
+    merchantSettingsTab: 'Merchant Settings',
+    accountId: '//label[text()="Account ID"]//following-sibling::div//input',
+    acceptorId: '//label[text()="Acceptor ID"]//following-sibling::div//input',
+    accountToken: '//label[text()="Account Token"]//following-sibling::div//input',
+    applicationId: '//label[text()="Application ID"]//following-sibling::div//input',
+    save: "//button[text()='Save' and not (@disabled)]",
+    confirm: "//button[text()='CONFIRM']",
+    merchantSettingsSavedSuccessfullyMessage: "//div[contains(@class, 'MuiAlert-message') and contains(text(), 'Merchant Settings Saved Successfully!')]",
+    merchantSettingsValidationSuccessMessage: "//div[contains(@class, 'MuiAlert-message') and contains(text(), 'Merchant settings validated successfully!')]",
+    merchantSettingsValidationFailedMessage: "//div[contains(@class, 'MuiAlert-message') and contains(text(), 'Validation failed: Invalid credentials!')]",
+    categoryBundleClearButton: "(//label[text()='Category']/following::button[@title='Clear'])[1]",
+    subCategoryBundleClearButton: "(//label[text()='Sub-Category']/following::button[@title='Clear'])[1]",
+}

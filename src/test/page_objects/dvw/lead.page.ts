@@ -1,0 +1,23 @@
+export const dvw_lead_page_selectors = {
+    userType: "[data-test-id='Business Unit Admin']",
+    buType: "[id='businessUnit-selection']",
+    selectCompany: "text=Dryer Vent Wizard of Sacramento, DVWCA014",
+    proceedButton: "text=Proceed",
+    work: "[id='work']",
+    leads: "[id='leads']",
+    newWorkOrderButton: "[data-test-id='wo-button-NewWorkOrder']",
+    customerSearchText: "input[id='wo-customer-search']",
+    customerSearchEnterKey: "input[id='wo-customer-search']",
+    selectCustomer: "(//td[@class='MuiTableCell-root MuiTableCell-body pt-1 pb-2 pl-2 pr-2'])[1]",
+    appointmentSelect: "[id='wo-appointment-select']",
+    appointmentTypeNew: "[data-testid='dropdown-list-item-New']",
+    saveAsLeadText: "text=Save As Lead",
+    workOrderReferralSource: "[id='wo-referral-source-select']",
+    referralListItem: "[data-testid='dropdown-list-item-Referral June13 Ram']",
+    referralNameButton: "[data-testid='referral-name-btn']",
+    item1: "[data-testid='sourceItem-1']",
+    sourceSelectSave: "span[aria-label='Save source select'] span[class='MuiButton-label theme-label-btn']",
+    dataRangePicker: "[class='filter-date-range-picker']",
+    thisWeek: "[id='ThisWeek_1']",
+    rowCheck: "(//td[@class='e-rowcell e-templatecell e-detailrowvisible'])[8]"
+};

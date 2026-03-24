@@ -1,0 +1,32 @@
+export const campaign_selectors = {
+    callCampaignIcon:"Call Campaign",
+    addCampaign:"Add Campaign",
+    campaignName:"Name",
+    campaignDisplay:"Display Name",
+    selectBrand:"Brand",
+    franchisesName:"Franchises",
+    selectCountry:"Country",
+    phoneNumber:"Phone Number",
+    campaignStartDate:"Start Date",
+    campaignEndDate:"End Date",
+    supportType:"Support Type",
+    numberType:"Number Type",
+    addReferralTypes:"Add Referral Types",
+    campaignReferralType:"Referral Types",
+    selectReferralSource:"Referral Source",
+    addCampaignButton:"Add campaign",
+    createCampaignSuccessMessage:"Campaign Add successfully!",
+    campaignFilters:"FilterAltIcon",
+    campaignSearchName:"Campaign Name",
+    activeCampaign:"Active Campaign",
+    searchButton:"Search",
+    editButton:"Edit",
+    clearButton:"Clear",
+    updateCampaign:"Update campaign",
+    campaignSuccessMessage:"Campaign Update successfully!",
+    deleteButton:"[aria-label=\"Delete\"]",
+    delete:"DELETE",
+    deleteSuccessMessage:"Campaign Deleted Successfully!"
+
+
+}
